@@ -1,0 +1,29 @@
+# BANANA ZOOM 내려받기
+
+현미경 관찰부터 AI 탐구까지, 작은 세상을 발견하는 초등 과학 탐구 프로그램 **BANANA ZOOM**의 Windows 배포 파일을 올리는 저장소예요.
+
+- 다운로드 페이지: https://banana-zoom.vercel.app/download
+- 설치 및 이용 안내(선생님용): https://banana-zoom.vercel.app/download/guide
+- 설치 없이 웹에서 체험: https://banana-zoom.vercel.app/preview
+
+## 지금 상태
+
+**정식 공개 준비 중이에요.** 공개 조건(캐릭터 이미지 이용 권리, 다른 PC 설치 시험 등)을 마치면 이 저장소의 [Releases](https://github.com/sinjhon1245-cell/banana-zoom-downloads/releases)에 설치 파일이 올라오고, 다운로드 페이지와 설치된 앱의 업데이트 안내가 함께 바뀌어요.
+
+## 릴리스에 들어가는 파일
+
+| 파일 | 용도 |
+| --- | --- |
+| `BANANA_ZOOM_Setup.exe` | 설치 파일(권장). 관리자 권한 없이 지금 Windows 사용자 계정에 설치 |
+| `BANANA_ZOOM_Portable.zip` | 무설치 버전. 설치가 막힌 PC에서 압축을 풀어 `BANANA ZOOM.exe` 실행 |
+| `BANANA_ZOOM_Guide.pdf` | 선생님용 설치 및 이용 안내 |
+| `SHA256SUMS.txt`, `BUILD.json` | 파일별 SHA-256, 버전과 빌드 정보 |
+| `BANANA_ZOOM_THIRD_PARTY_SOURCES.zip` | 함께 든 LGPL·MPL 구성 요소의 대응 소스 |
+| `THIRD-PARTY-NOTICES.txt` | 함께 든 소프트웨어의 라이선스 고지 |
+
+- 한 버전의 파일은 공개한 뒤 바꾸지 않아요. 고칠 것이 있으면 새 버전으로 올려요.
+- 설치 파일에는 아직 코드 서명이 없어요. “Windows의 PC 보호” 창이 뜰 수 있어요. 학교 보안 정책은 우회하지 말고 정보 담당자에게 문의해 주세요.
+- SHA-256은 받은 파일이 공개된 파일과 같은지 확인하는 값이에요(만든 사람을 보증하는 코드 서명과는 달라요). PowerShell: `Get-FileHash .\BANANA_ZOOM_Setup.exe -Algorithm SHA256`
+- 설치 파일에는 학생 정보, 운영자 코드, 서버 인증키가 들어 있지 않아요.
+
+이 저장소에는 배포 파일과 안내만 있어요. 현미경 참고 사진의 출처와 라이선스는 https://banana-zoom.vercel.app/explore#credits 에 있어요.
